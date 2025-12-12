@@ -1,0 +1,147 @@
+/* Component specific styles */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--spacing-lg);
+}
+
+/* Stat Card */
+.stat-card {
+    grid-column: span 4;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 160px;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-sm);
+}
+
+.stat-title {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.stat-icon {
+    padding: 8px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.stat-amount {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+}
+
+.stat-change {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.stat-change.positive {
+    color: var(--color-success);
+}
+
+.stat-change.negative {
+    color: var(--color-error);
+}
+
+/* Analytics Chart */
+.analytics-section {
+    grid-column: span 8;
+    height: 400px;
+}
+
+/* Recent Transactions */
+.transactions-section {
+    grid-column: span 4;
+    height: 400px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.transaction-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+.trans-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--bg-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+}
+
+.trans-details {
+    flex: 1;
+}
+
+.trans-title {
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.trans-date {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.trans-amount {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Responsive Grid */
+@media (max-width: 1024px) {
+    .stat-card {
+        grid-column: span 6;
+    }
+
+    .analytics-section {
+        grid-column: span 12;
+    }
+
+    .transactions-section {
+        grid-column: span 12;
+    }
+}
+
+@media (max-width: 600px) {
+    .stat-card {
+        grid-column: span 12;
+    }
+}
